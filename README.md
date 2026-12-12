@@ -125,7 +125,3 @@ Every texture is painted in code in `src/textures.js` (nebula sky, planet, rock 
 Every model is built from three.js geometry in code (ship, asteroids, lasers, explosion fragments).
 
 Library: three.js 0.187.0 (MIT licence), installed with npm. Vite is used to run the game.
-
-## AI Use
-
-Had help explaining the game in readme and report. Asked to make a clean structure for the reused code from the race code.
