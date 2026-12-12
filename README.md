@@ -128,4 +128,4 @@ Library: three.js 0.187.0 (MIT licence), installed with npm. Vite is used to run
 
 ## AI Use
 
-Had help explaining the game in readme and report parts
+Had help explaining the game in readme and report. Asked to make a clean structure for the reused code from the race code.
